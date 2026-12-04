@@ -6,7 +6,7 @@ Keep the most BTC. The score is final BTC × (1 − worst drawdown), so avoiding
 drawdowns matters as much as gaining: a trade that wins 2% but costs a 3%
 drawdown along the way loses score. The bot therefore trades only clear
 per-asset trends versus BTC, exits fast when a trend turns, and cuts all
-exposure when total equity drops 3% below its peak.
+exposure when total equity drops 1.5% below its peak.
 
 ## Inputs
 
